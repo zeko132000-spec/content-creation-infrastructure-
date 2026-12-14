@@ -1,0 +1,9 @@
+# قوالب خفيفة — ثبّت ما تحتاجه فقط
+edge-tts>=7.0
+faster-whisper>=1.0
+pysubs2>=1.7
+rembg>=2.0
+Pillow>=10.0
+moviepy>=2.0
+yt-dlp>=2024.0
+trafilatura>=1.0
